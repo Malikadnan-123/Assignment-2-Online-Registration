@@ -1,0 +1,280 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: #f2f5fa;
+    color: #18243a;
+    font: 15px/1.55 Arial, sans-serif
+}
+
+header {
+    background: #14223c;
+    color: white
+}
+
+.topbar {
+    max-width: 1120px;
+    margin: auto;
+    padding: 19px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 800
+}
+
+.logo span {
+    color: #55d4bd
+}
+
+.layout {
+    max-width: 1120px;
+    margin: 45px auto;
+    padding: 0 22px;
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 45px;
+    align-items: start
+}
+
+.intro {
+    padding: 30px 10px
+}
+
+.eyebrow {
+    color: #087e77;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 12px
+}
+
+.intro h1 {
+    font-size: 54px;
+    line-height: 1.04;
+    margin: 14px 0
+}
+
+.intro>p:not(.eyebrow) {
+    color: #66748a;
+    max-width: 370px;
+    font-size: 17px
+}
+
+.step {
+    margin-top: 26px;
+    font-weight: bold;
+    color: #0c7b74
+}
+
+.step span {
+    color: #59677c;
+    font-weight: normal;
+    margin-left: 12px
+}
+
+.form-card {
+    background: white;
+    border-radius: 18px;
+    padding: 34px;
+    box-shadow: 0 14px 40px #152a4814
+}
+
+.form-card h2 {
+    margin: 0;
+    font-size: 27px
+}
+
+.muted {
+    color: #8290a2;
+    margin-top: 4px
+}
+
+.field {
+    margin: 18px 0
+}
+
+.field label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+    font-size: 14px
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid #d8e0ea;
+    border-radius: 8px;
+    font: inherit;
+    background: #fbfcfe;
+    color: #18243a
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    outline: 2px solid #9ce5d8;
+    border-color: #168d82
+}
+
+.field textarea {
+    resize: vertical
+}
+
+.two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px
+}
+
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 8px;
+    background: #087f78;
+    color: white;
+    padding: 13px 20px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer
+}
+
+.submit {
+    width: 100%;
+    margin-top: 5px
+}
+
+.button:hover {
+    background: #066a65
+}
+
+.errors {
+    background: #fff0f0;
+    color: #a32323;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 16px 0
+}
+
+.errors ul {
+    margin: 5px 0 0;
+    padding-left: 20px
+}
+
+.success {
+    text-align: center;
+    padding: 10px 0 24px;
+    border-bottom: 1px solid #e8edf3
+}
+
+.check {
+    margin: auto;
+    background: #e1f8f1;
+    color: #087f78;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 27px
+}
+
+.success h2 {
+    margin: 12px 0 4px;
+    color: #087f78
+}
+
+.success p {
+    color: #748197;
+    margin: 0
+}
+
+.section-heading {
+    margin: 22px 0 12px
+}
+
+.result-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 25px
+}
+
+.result-grid>div {
+    padding: 12px;
+    background: #f7f9fc;
+    border-radius: 8px;
+    overflow-wrap: anywhere
+}
+
+.result-grid small {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #7d8a9c;
+    font-weight: bold
+}
+
+.result-grid p {
+    margin: 5px 0 0;
+    font-weight: 600
+}
+
+.result-grid .full {
+    grid-column: 1/-1
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8290a2;
+    font-size: 13px
+}
+
+@media(max-width:800px) {
+    .layout {
+        grid-template-columns: 1fr;
+        margin: 20px auto;
+        gap: 10px
+    }
+
+    .intro {
+        padding: 15px 5px
+    }
+
+    .intro h1 {
+        font-size: 42px
+    }
+
+    .step {
+        display: inline-block;
+        margin: 12px 14px 0 0
+    }
+
+    .form-card {
+        padding: 25px 20px
+    }
+}
+
+@media(max-width:520px) {
+
+    .two,
+    .result-grid {
+        grid-template-columns: 1fr
+    }
+
+    .result-grid .full {
+        grid-column: auto
+    }
+
+    .topbar>span:last-child {
+        font-size: 12px
+    }
+}
